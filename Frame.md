@@ -29,9 +29,9 @@ A frame is a series of bytes that contain a header for the reliability of the by
 
 #### Methods
 
-- [init](#init())
-- [recv](#recv(stream) -> [Frame](#frame))
-- [to](#to() -> BinaryStream)
+- [init](#init)
+- [recv](#recvstream---frame)
+- [to](#to---binarystream)
 
 
 
